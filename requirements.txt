@@ -1,0 +1,9 @@
+# Package versions used for the analyses in the paper (Python 3.11, CPU build of PyTorch).
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.0.1
+numpy==1.23.5
+pandas==2.0.3
+scikit-learn==1.3.0
+scipy==1.11.1
+optuna==3.3.0
+PyYAML==6.0

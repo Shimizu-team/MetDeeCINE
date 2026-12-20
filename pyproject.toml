@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "metdeecine"
+description = "Metabolism-informed neural networks for inferring concentration control coefficients from multi-omics data"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scikit-learn", "torch", "pyyaml", "optuna"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+metdeecine = "metdeecine.cli:main"
+
+[tool.setuptools]
+packages = ["metdeecine"]
+
+[tool.setuptools.dynamic]
+version = {attr = "metdeecine.__version__"}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
